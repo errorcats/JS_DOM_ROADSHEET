@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JS Learning Roadmap // DOM Tree Style</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="header-system">
+      <h1>JS_DOM_ROADSHEET</h1>
+      <div class="sys-status">LANGUAGE: UA // DESIGN: INDUSTRIAL TECHWEAR</div>
+    </header>
+
+    <div class="roadmap-container">
+      <div
+        class="core-branch"
+        style="display: flex; flex-direction: column; gap: 30px"
+      >
+        <div class="dom-node" data-node="<div.variables>">
+          <h3 class="node-title">
+            <span class="tag-syntax">&lt;div&gt;</span> Змінні та типи даних
+          </h3>
+          <div class="node-content">
+            <div class="sub-item">let / const</div>
+            <div class="sub-item">
+              Примітиви
+              <span>(String, Number, Boolean, Null, Undefined)</span>
+            </div>
+            <div class="sub-item">Об'єкти та Масиви</div>
+          </div>
+        </div>
+
+        <div class="dom-node" data-node="<div.logic>">
+          <h3 class="node-title">
+            <span class="tag-syntax">&lt;div&gt;</span> Логіка та розгалуження
+          </h3>
+          <div class="node-content">
+            <div class="sub-item">
+              Умовні оператори <span>(if / else, тернарний оператор)</span>
+            </div>
+            <div class="sub-item">
+              Логічні оператори <span>(&&, ||, !)</span>
+            </div>
+            <div class="sub-item">
+              Цикли <span>(for, while, do while)</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="dom-node" data-node="<div.functions>">
+          <h3 class="node-title">
+            <span class="tag-syntax">&lt;div&gt;</span> Функції (Серце мови)
+          </h3>
+          <div class="node-content">
+            <div class="sub-item">
+              Function Declaration <span>vs</span> Function Expression
+            </div>
+            <div class="sub-item">
+              Стрілочні функції <span>(Arrow functions)</span>
+            </div>
+            <div class="sub-item">
+              Області видимости <span>(Scope) & Замикання (Closures)</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="dom-node" data-node="<div.data-methods>">
+          <h3 class="node-title">
+            <span class="tag-syntax">&lt;div&gt;</span> Робота з даними
+          </h3>
+          <div class="node-content">
+            <div class="sub-item">Методи рядків та чисел</div>
+            <div class="sub-item">
+              Методи масивів <span>(map, filter, reduce, forEach)</span>
+            </div>
+            <div class="sub-item">
+              Деструктуризація <span>& Spread/Rest оператори</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="dom-node" data-node="<section.async>">
+          <h3 class="node-title">
+            <span class="tag-syntax">&lt;section&gt;</span> Асинхронний JS
+            (Робота з мережею)
+          </h3>
+          <div class="node-content">
+            <div class="sub-item">
+              Синхронний <span>vs</span> Асинхронний код
+            </div>
+            <div class="sub-item">Callbacks <span>(пекло колбеків)</span></div>
+            <div class="sub-item">
+              Promises <span>(then, catch, finally)</span>
+            </div>
+            <div class="sub-item">
+              Async / Await <span>& Fetch API (запити)</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="dom-node" data-node="<section.paradigms>">
+          <h3 class="node-title">
+            <span class="tag-syntax">&lt;section&gt;</span> Парадигми
+            програмування
+          </h3>
+          <div class="node-content">
+            <div class="sub-item">
+              ООП: <span>Класи, Прототипи, контекст 'this'</span>
+            </div>
+            <div class="sub-item">
+              Функціональне програмування:
+              <span>Чисті функції, Іммутабельність</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="branching-zone">
+        <div class="dom-node path-frontend" data-node="<article.frontend>">
+          <h3 class="node-title">
+            <span class="tag-syntax">&lt;article&gt;</span> Frontend Developer
+          </h3>
+          <div class="career-focus">
+            Фокус: Браузер, взаємодія з користувачем, візуалізація.
+          </div>
+          <ul class="career-list">
+            <li>
+              <b>1. DOM-маніпуляції:</b> Пошук елементів (querySelector), зміна
+              стилів, створення та видалення тегів «на льоту».
+            </li>
+            <li>
+              <b>2. Події (Events):</b> Обробка кліків, інпутів, скролу.
+              Спливання та занурення подій (Bubbling & Capturing).
+            </li>
+            <li>
+              <b>3. Браузерні сховища:</b> LocalStorage, SessionStorage,
+              Cookies.
+            </li>
+            <li>
+              <b>4. Екосистема:</b> Модульність (ES Modules), Складальники (Vite
+              / Webpack).
+            </li>
+            <li>
+              <b>5. Фреймворки (Вершина):</b> Вивчення React, Vue.js або Angular
+              (на вибір).
+            </li>
+          </ul>
+        </div>
+
+        <div class="dom-node path-backend" data-node="<article.backend>">
+          <h3 class="node-title">
+            <span class="tag-syntax">&lt;article&gt;</span> Backend Developer
+          </h3>
+          <div class="career-focus">
+            Фокус: Сервер, бази даних, безпека (DOM тут НЕ потрібен).
+          </div>
+          <ul class="career-list">
+            <li>
+              <b>1. Node.js:</b> Розуміння рушія V8, глобальні об'єкти, подійний
+              цикл (Event Loop).
+            </li>
+            <li>
+              <b>2. Вбудовані модулі:</b> Робота з файлами (fs), створення
+              серверів (http).
+            </li>
+            <li>
+              <b>3. Менеджери пакетів:</b> Глибоке розуміння npm / yarn / pnpm.
+            </li>
+            <li>
+              <b>4. Фреймворки:</b> Express.js або Nest.js (створення REST API).
+            </li>
+            <li>
+              <b>5. Бази даних:</b> Робота з MongoDB (Mongoose) або PostgreSQL
+              (Prisma ORM) через JS.
+            </li>
+          </ul>
+        </div>
+
+        <div class="dom-node path-qa" data-node="<article.qa-auto>">
+          <h3 class="node-title">
+            <span class="tag-syntax">&lt;article&gt;</span> QA Automation
+          </h3>
+          <div class="career-focus">
+            Фокус: Перевірка чужого коду на міцність, написання тест-скриптів.
+          </div>
+          <ul class="career-list">
+            <li>
+              <b>1. Unit-тести:</b> Перевірка окремих функцій за допомогою
+              бібліотеки Jest.
+            </li>
+            <li>
+              <b>2. Integration-тести:</b> Перевірка взаємодії модулів між
+              собою.
+            </li>
+            <li>
+              <b>3. E2E Тестування:</b> Имітація дій реального користувача в
+              браузері за допомогою Playwright або Cypress.
+            </li>
+            <li>
+              <b>4. Робота з CI/CD:</b> Запуск тестів автоматично при кожному
+              оновленні коду (GitHub Actions).
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
